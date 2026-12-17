@@ -1,29 +1,33 @@
+
 # Python
 __pycache__/
-*.pyc
-*.pyo
-*.pyd
-.Python
+*.py[cod]
 *.egg-info/
+.Python
 dist/
 build/
 
-# Environment
-.env
-.env.local
+# Environnements
+.venv/
 venv/
 env/
 
-# Streamlit
-.streamlit/
+# Variables et secrets
+.env
+.env.*
+!.env.example
 
-# OS
-.DS_Store
-Thumbs.db
+# Streamlit
+.streamlit/*
+!.streamlit/config.toml
 
 # IDE
 .vscode/
 .idea/
 
-# Test uploads
+# Système
+.DS_Store
+Thumbs.db
+
+# Fichiers PDF de test
 *.pdf

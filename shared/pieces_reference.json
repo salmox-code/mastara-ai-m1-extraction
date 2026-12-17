@@ -1,0 +1,44 @@
+
+{
+  "documents": [
+    {
+      "id": "carte_identite",
+      "name": "Carte nationale d'identité",
+      "aliases": [
+        "CIN",
+        "copie de la CNI",
+        "copie de la carte nationale d'identité",
+        "نسخة من البطاقة الوطنية للتعريف"
+      ]
+    },
+    {
+      "id": "justificatif_domicile",
+      "name": "Justificatif de domicile",
+      "aliases": [
+        "justificatif de domicile",
+        "preuve de domicile",
+        "attestation de résidence",
+        "certificat de résidence",
+        "شهادة السكنى"
+      ]
+    },
+    {
+      "id": "carte_sejour",
+      "name": "Carte de séjour",
+      "aliases": [
+        "copie de la carte de séjour",
+        "carte de séjour",
+        "نسخة من بطاقة الإقامة"
+      ]
+    },
+    {
+      "id": "contrat_vente",
+      "name": "Contrat de vente",
+      "aliases": [
+        "copie du contrat de vente",
+        "contrat de vente du bien",
+        "نسخة من عقد البيع"
+      ]
+    }
+  ]
+}
